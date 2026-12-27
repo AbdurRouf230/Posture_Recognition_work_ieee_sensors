@@ -1,0 +1,26 @@
+{
+ "source": "voltage and current read by the user, given on 2026-12-26; instrument, measuring point, averaging and board state not recorded",
+ "voltage_v": [
+  3.2,
+  3.3
+ ],
+ "current_a": [
+  0.09,
+  0.24
+ ],
+ "on_board_s_per_frame": 0.136099,
+ "power_w": [
+  0.288,
+  0.792
+ ],
+ "energy_per_frame_mj": [
+  39.2,
+  107.8
+ ],
+ "energy_per_day_wh_continuous": [
+  6.9,
+  19.0
+ ],
+ "method": "bounds: lowest V x lowest I, highest V x highest I; energy = power x (encoding + inference) time, mean of the seed medians",
+ "single value": "python bench_esp32.py --port COMx --seed 7 --power 60 (60 s idle, 60 s inference; asks for the average currents)"
+}

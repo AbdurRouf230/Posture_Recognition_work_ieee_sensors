@@ -1,0 +1,14 @@
+{
+ "thermalnet": 4.641,
+ "mobilenet_v3_small": 4.972,
+ "shufflenet_v2_x1_0": 8.457,
+ "mobilenet_v2": 9.095,
+ "yolov8n": 11.271,
+ "yolo11n": 12.41,
+ "rexnet_100": 13.481,
+ "efficientnet_b0": 13.673,
+ "yolo26n": 14.759,
+ "resnet18": 21.23,
+ "vgg16": 89.189,
+ "vgg19": 112.038
+}

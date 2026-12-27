@@ -1,0 +1,19 @@
+{
+ "target": "esp32s3",
+ "model": "thermalnet_v2",
+ "seed": 7,
+ "cores": 2,
+ "chip_revision": 2,
+ "cpu_mhz": 240,
+ "flash_bytes": 8388608,
+ "psram_bytes": 0,
+ "idf": "v5.5.5",
+ "model_bytes": 341864,
+ "sketch_bytes": 770800,
+ "arena_bytes": 204800,
+ "arena_used_bytes": 165400,
+ "arena_in_psram": false,
+ "free_internal_heap": 118732,
+ "min_free_internal_heap": 118492,
+ "framework": "arduino-esp32 3.3.12"
+}

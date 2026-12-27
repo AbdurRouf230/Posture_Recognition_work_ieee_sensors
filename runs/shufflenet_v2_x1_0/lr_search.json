@@ -1,0 +1,16 @@
+{
+ "0.0003": {
+  "lr": 0.0003,
+  "val_rmse": 0.9884204864501953,
+  "val_accuracy": 0.9921157360076904,
+  "qualified": true,
+  "best_epoch": 17
+ },
+ "0.001": {
+  "lr": 0.001,
+  "val_rmse": 1.0731111764907837,
+  "val_accuracy": 0.9889392852783203,
+  "qualified": true,
+  "best_epoch": 33
+ }
+}

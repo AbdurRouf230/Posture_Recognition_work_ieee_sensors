@@ -1,0 +1,16 @@
+{
+ "5e-05": {
+  "lr": 5e-05,
+  "val_rmse": 1.040184736251831,
+  "val_accuracy": 0.9921724200248718,
+  "qualified": true,
+  "best_epoch": 34
+ },
+ "0.0002": {
+  "lr": 0.0002,
+  "val_rmse": 1.0989322662353516,
+  "val_accuracy": 0.9896767139434814,
+  "qualified": true,
+  "best_epoch": 34
+ }
+}

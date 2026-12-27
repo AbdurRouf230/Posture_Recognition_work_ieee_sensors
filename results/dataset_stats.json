@@ -1,0 +1,56 @@
+{
+ "released_frames": {
+  "train_val_test": 88417,
+  "inference_set": 2748,
+  "total": 91165
+ },
+ "frames_with_left_out_130": 91295,
+ "classes_released": {
+  "Single Person": 42095,
+  "Dual Person": 31197,
+  "No person": 17873
+ },
+ "classes_with_left_out_130": {
+  "Single Person": 42210,
+  "Dual Person": 31212,
+  "No person": 17873
+ },
+ "posture_halves_released": {
+  "sitting": 36593,
+  "standing": 36582,
+  "lying": 31314
+ },
+ "rooms_train_val_test": {
+  "B": 79754,
+  "A": 8663
+ },
+ "recordings_per_room": {
+  "A": 33,
+  "B": 26
+ },
+ "time_split": {
+  "train": 61866,
+  "test": 17736,
+  "val": 8815
+ },
+ "test_classes": {
+  "Single Person": 8182,
+  "Dual Person": 5993,
+  "No person": 3561
+ },
+ "test_frames_room_A": 1762,
+ "ambient_median_c_per_recording": [
+  28.883419036865234,
+  35.10940933227539
+ ],
+ "warmest_box_pixel_above_median_c": {
+  "standing": 4.05570125579834,
+  "sitting": 4.06666898727417,
+  "lying": 3.1923608779907227
+ },
+ "room_A_mean_box_width_px": {
+  "room A single person standing": 10.380910683012258,
+  "room A single person sitting": 13.807093425605537,
+  "room A single person lying": 16.300353356890458
+ }
+}

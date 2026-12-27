@@ -1,0 +1,47 @@
+{
+ "frames": 2748,
+ "frames_with_blob_label": 2740,
+ "blob_vs_human": {
+  "accuracy": 0.999452531337738,
+  "rmse": 0.8643105030059814,
+  "mean_iou": 0.9011173248291016,
+  "precision_iou50": 0.9945123195648193,
+  "det_f1": 0.9945123472187578,
+  "posture_macro_f1": 0.9997360948935383,
+  "rmse_slot_agnostic": 0.729484498500824,
+  "frames": 2740
+ },
+ "per_class": {
+  "Dual Person": {
+   "accuracy": 1.0,
+   "rmse": 0.7424561381340027,
+   "mean_iou": 0.9214622974395752,
+   "precision_iou50": 0.9926739931106567,
+   "det_f1": 0.9926739926739927,
+   "posture_macro_f1": 1.0,
+   "rmse_slot_agnostic": 0.7424561381340027,
+   "frames": 1365
+  },
+  "No person": {
+   "accuracy": 1.0,
+   "rmse": 0.0,
+   "mean_iou": 0.0,
+   "precision_iou50": 0.0,
+   "det_f1": NaN,
+   "posture_macro_f1": NaN,
+   "rmse_slot_agnostic": NaN,
+   "frames": 96
+  },
+  "Single Person": {
+   "accuracy": 0.9988272190093994,
+   "rmse": 1.006012201309204,
+   "mean_iou": 0.8576911091804504,
+   "precision_iou50": 0.9984362721443176,
+   "det_f1": 0.9984362783424551,
+   "posture_macro_f1": 0.9990294061178684,
+   "rmse_slot_agnostic": 0.7427735924720764,
+   "frames": 1279
+  }
+ },
+ "frames_box_changed_gt_0p5px": 1675
+}

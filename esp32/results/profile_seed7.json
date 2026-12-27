@@ -1,0 +1,898 @@
+{
+ "seed": 7,
+ "board": {
+  "target": "esp32s3",
+  "model": "thermalnet_v2",
+  "seed": 7,
+  "cores": 2,
+  "chip_revision": 2,
+  "cpu_mhz": 240,
+  "flash_bytes": 8388608,
+  "psram_bytes": 8388608,
+  "idf": "v5.5.5",
+  "model_bytes": 343888,
+  "sketch_bytes": 778656,
+  "arena_bytes": 166464,
+  "arena_used_bytes": 165432,
+  "arena_in_psram": false,
+  "free_internal_heap": 148888,
+  "min_free_internal_heap": 148648,
+  "framework": "arduino-esp32 3.3.12"
+ },
+ "runs": 5,
+ "total_us": 135321.0,
+ "by_op_type": {
+  "CONV_2D": [
+   63255.0,
+   31
+  ],
+  "DEPTHWISE_CONV_2D": [
+   35646.0,
+   16
+  ],
+  "ADD": [
+   14206.0,
+   7
+  ],
+  "PAD": [
+   4031.0,
+   2
+  ],
+  "AVERAGE_POOL_2D": [
+   593.0,
+   6
+  ],
+  "LOGISTIC": [
+   1498.0,
+   5
+  ],
+  "MUL": [
+   15359.0,
+   5
+  ],
+  "CONCATENATION": [
+   101.0,
+   1
+  ],
+  "FULLY_CONNECTED": [
+   614.0,
+   2
+  ],
+  "RESHAPE": [
+   18.0,
+   1
+  ]
+ },
+ "ops": [
+  {
+   "index": 0,
+   "op": "CONV_2D",
+   "output_shape": [
+    1,
+    24,
+    32,
+    32
+   ],
+   "us": 12829.0
+  },
+  {
+   "index": 1,
+   "op": "DEPTHWISE_CONV_2D",
+   "output_shape": [
+    1,
+    24,
+    32,
+    32
+   ],
+   "us": 4430.0
+  },
+  {
+   "index": 2,
+   "op": "CONV_2D",
+   "output_shape": [
+    1,
+    24,
+    32,
+    32
+   ],
+   "us": 4039.0
+  },
+  {
+   "index": 3,
+   "op": "DEPTHWISE_CONV_2D",
+   "output_shape": [
+    1,
+    24,
+    32,
+    32
+   ],
+   "us": 4322.0
+  },
+  {
+   "index": 4,
+   "op": "CONV_2D",
+   "output_shape": [
+    1,
+    24,
+    32,
+    32
+   ],
+   "us": 4005.0
+  },
+  {
+   "index": 5,
+   "op": "ADD",
+   "output_shape": [
+    1,
+    24,
+    32,
+    32
+   ],
+   "us": 3768.0
+  },
+  {
+   "index": 6,
+   "op": "DEPTHWISE_CONV_2D",
+   "output_shape": [
+    1,
+    24,
+    32,
+    32
+   ],
+   "us": 4321.0
+  },
+  {
+   "index": 7,
+   "op": "CONV_2D",
+   "output_shape": [
+    1,
+    24,
+    32,
+    32
+   ],
+   "us": 4005.0
+  },
+  {
+   "index": 8,
+   "op": "DEPTHWISE_CONV_2D",
+   "output_shape": [
+    1,
+    24,
+    32,
+    32
+   ],
+   "us": 4318.0
+  },
+  {
+   "index": 9,
+   "op": "CONV_2D",
+   "output_shape": [
+    1,
+    24,
+    32,
+    32
+   ],
+   "us": 4003.0
+  },
+  {
+   "index": 10,
+   "op": "ADD",
+   "output_shape": [
+    1,
+    24,
+    32,
+    32
+   ],
+   "us": 3717.0
+  },
+  {
+   "index": 11,
+   "op": "CONV_2D",
+   "output_shape": [
+    1,
+    6,
+    8,
+    32
+   ],
+   "us": 2663.0
+  },
+  {
+   "index": 12,
+   "op": "PAD",
+   "output_shape": [
+    1,
+    26,
+    34,
+    32
+   ],
+   "us": 2668.0
+  },
+  {
+   "index": 13,
+   "op": "DEPTHWISE_CONV_2D",
+   "output_shape": [
+    1,
+    12,
+    16,
+    32
+   ],
+   "us": 1015.0
+  },
+  {
+   "index": 14,
+   "op": "CONV_2D",
+   "output_shape": [
+    1,
+    12,
+    16,
+    64
+   ],
+   "us": 2048.0
+  },
+  {
+   "index": 15,
+   "op": "DEPTHWISE_CONV_2D",
+   "output_shape": [
+    1,
+    12,
+    16,
+    64
+   ],
+   "us": 2200.0
+  },
+  {
+   "index": 16,
+   "op": "CONV_2D",
+   "output_shape": [
+    1,
+    12,
+    16,
+    64
+   ],
+   "us": 2486.0
+  },
+  {
+   "index": 17,
+   "op": "DEPTHWISE_CONV_2D",
+   "output_shape": [
+    1,
+    12,
+    16,
+    64
+   ],
+   "us": 2197.0
+  },
+  {
+   "index": 18,
+   "op": "CONV_2D",
+   "output_shape": [
+    1,
+    12,
+    16,
+    64
+   ],
+   "us": 2475.0
+  },
+  {
+   "index": 19,
+   "op": "AVERAGE_POOL_2D",
+   "output_shape": [
+    1,
+    1,
+    1,
+    64
+   ],
+   "us": 129.0
+  },
+  {
+   "index": 20,
+   "op": "CONV_2D",
+   "output_shape": [
+    1,
+    1,
+    1,
+    8
+   ],
+   "us": 51.0
+  },
+  {
+   "index": 21,
+   "op": "CONV_2D",
+   "output_shape": [
+    1,
+    1,
+    1,
+    64
+   ],
+   "us": 43.0
+  },
+  {
+   "index": 22,
+   "op": "LOGISTIC",
+   "output_shape": [
+    1,
+    1,
+    1,
+    64
+   ],
+   "us": 235.0
+  },
+  {
+   "index": 23,
+   "op": "MUL",
+   "output_shape": [
+    1,
+    12,
+    16,
+    64
+   ],
+   "us": 4398.0
+  },
+  {
+   "index": 24,
+   "op": "ADD",
+   "output_shape": [
+    1,
+    12,
+    16,
+    64
+   ],
+   "us": 1887.0
+  },
+  {
+   "index": 25,
+   "op": "DEPTHWISE_CONV_2D",
+   "output_shape": [
+    1,
+    12,
+    16,
+    64
+   ],
+   "us": 2257.0
+  },
+  {
+   "index": 26,
+   "op": "CONV_2D",
+   "output_shape": [
+    1,
+    12,
+    16,
+    64
+   ],
+   "us": 2522.0
+  },
+  {
+   "index": 27,
+   "op": "DEPTHWISE_CONV_2D",
+   "output_shape": [
+    1,
+    12,
+    16,
+    64
+   ],
+   "us": 2214.0
+  },
+  {
+   "index": 28,
+   "op": "CONV_2D",
+   "output_shape": [
+    1,
+    12,
+    16,
+    64
+   ],
+   "us": 2490.0
+  },
+  {
+   "index": 29,
+   "op": "AVERAGE_POOL_2D",
+   "output_shape": [
+    1,
+    1,
+    1,
+    64
+   ],
+   "us": 107.0
+  },
+  {
+   "index": 30,
+   "op": "CONV_2D",
+   "output_shape": [
+    1,
+    1,
+    1,
+    8
+   ],
+   "us": 28.0
+  },
+  {
+   "index": 31,
+   "op": "CONV_2D",
+   "output_shape": [
+    1,
+    1,
+    1,
+    64
+   ],
+   "us": 44.0
+  },
+  {
+   "index": 32,
+   "op": "LOGISTIC",
+   "output_shape": [
+    1,
+    1,
+    1,
+    64
+   ],
+   "us": 185.0
+  },
+  {
+   "index": 33,
+   "op": "MUL",
+   "output_shape": [
+    1,
+    12,
+    16,
+    64
+   ],
+   "us": 4356.0
+  },
+  {
+   "index": 34,
+   "op": "ADD",
+   "output_shape": [
+    1,
+    12,
+    16,
+    64
+   ],
+   "us": 1907.0
+  },
+  {
+   "index": 35,
+   "op": "CONV_2D",
+   "output_shape": [
+    1,
+    6,
+    8,
+    32
+   ],
+   "us": 1546.0
+  },
+  {
+   "index": 36,
+   "op": "PAD",
+   "output_shape": [
+    1,
+    14,
+    18,
+    64
+   ],
+   "us": 1363.0
+  },
+  {
+   "index": 37,
+   "op": "DEPTHWISE_CONV_2D",
+   "output_shape": [
+    1,
+    6,
+    8,
+    64
+   ],
+   "us": 581.0
+  },
+  {
+   "index": 38,
+   "op": "CONV_2D",
+   "output_shape": [
+    1,
+    6,
+    8,
+    128
+   ],
+   "us": 1443.0
+  },
+  {
+   "index": 39,
+   "op": "DEPTHWISE_CONV_2D",
+   "output_shape": [
+    1,
+    6,
+    8,
+    128
+   ],
+   "us": 1162.0
+  },
+  {
+   "index": 40,
+   "op": "CONV_2D",
+   "output_shape": [
+    1,
+    6,
+    8,
+    128
+   ],
+   "us": 2088.0
+  },
+  {
+   "index": 41,
+   "op": "DEPTHWISE_CONV_2D",
+   "output_shape": [
+    1,
+    6,
+    8,
+    128
+   ],
+   "us": 1163.0
+  },
+  {
+   "index": 42,
+   "op": "CONV_2D",
+   "output_shape": [
+    1,
+    6,
+    8,
+    128
+   ],
+   "us": 2062.0
+  },
+  {
+   "index": 43,
+   "op": "AVERAGE_POOL_2D",
+   "output_shape": [
+    1,
+    1,
+    1,
+    128
+   ],
+   "us": 100.0
+  },
+  {
+   "index": 44,
+   "op": "CONV_2D",
+   "output_shape": [
+    1,
+    1,
+    1,
+    16
+   ],
+   "us": 116.0
+  },
+  {
+   "index": 45,
+   "op": "CONV_2D",
+   "output_shape": [
+    1,
+    1,
+    1,
+    128
+   ],
+   "us": 82.0
+  },
+  {
+   "index": 46,
+   "op": "LOGISTIC",
+   "output_shape": [
+    1,
+    1,
+    1,
+    128
+   ],
+   "us": 362.0
+  },
+  {
+   "index": 47,
+   "op": "MUL",
+   "output_shape": [
+    1,
+    6,
+    8,
+    128
+   ],
+   "us": 2204.0
+  },
+  {
+   "index": 48,
+   "op": "ADD",
+   "output_shape": [
+    1,
+    6,
+    8,
+    128
+   ],
+   "us": 971.0
+  },
+  {
+   "index": 49,
+   "op": "CONCATENATION",
+   "output_shape": [
+    1,
+    6,
+    8,
+    192
+   ],
+   "us": 101.0
+  },
+  {
+   "index": 50,
+   "op": "CONV_2D",
+   "output_shape": [
+    1,
+    6,
+    8,
+    128
+   ],
+   "us": 2740.0
+  },
+  {
+   "index": 51,
+   "op": "DEPTHWISE_CONV_2D",
+   "output_shape": [
+    1,
+    6,
+    8,
+    128
+   ],
+   "us": 1885.0
+  },
+  {
+   "index": 52,
+   "op": "CONV_2D",
+   "output_shape": [
+    1,
+    6,
+    8,
+    128
+   ],
+   "us": 2112.0
+  },
+  {
+   "index": 53,
+   "op": "DEPTHWISE_CONV_2D",
+   "output_shape": [
+    1,
+    6,
+    8,
+    128
+   ],
+   "us": 1207.0
+  },
+  {
+   "index": 54,
+   "op": "CONV_2D",
+   "output_shape": [
+    1,
+    6,
+    8,
+    128
+   ],
+   "us": 2067.0
+  },
+  {
+   "index": 55,
+   "op": "AVERAGE_POOL_2D",
+   "output_shape": [
+    1,
+    1,
+    1,
+    128
+   ],
+   "us": 96.0
+  },
+  {
+   "index": 56,
+   "op": "CONV_2D",
+   "output_shape": [
+    1,
+    1,
+    1,
+    16
+   ],
+   "us": 113.0
+  },
+  {
+   "index": 57,
+   "op": "CONV_2D",
+   "output_shape": [
+    1,
+    1,
+    1,
+    128
+   ],
+   "us": 132.0
+  },
+  {
+   "index": 58,
+   "op": "LOGISTIC",
+   "output_shape": [
+    1,
+    1,
+    1,
+    128
+   ],
+   "us": 357.0
+  },
+  {
+   "index": 59,
+   "op": "MUL",
+   "output_shape": [
+    1,
+    6,
+    8,
+    128
+   ],
+   "us": 2198.0
+  },
+  {
+   "index": 60,
+   "op": "ADD",
+   "output_shape": [
+    1,
+    6,
+    8,
+    128
+   ],
+   "us": 988.0
+  },
+  {
+   "index": 61,
+   "op": "DEPTHWISE_CONV_2D",
+   "output_shape": [
+    1,
+    6,
+    8,
+    128
+   ],
+   "us": 1204.0
+  },
+  {
+   "index": 62,
+   "op": "CONV_2D",
+   "output_shape": [
+    1,
+    6,
+    8,
+    128
+   ],
+   "us": 2091.0
+  },
+  {
+   "index": 63,
+   "op": "DEPTHWISE_CONV_2D",
+   "output_shape": [
+    1,
+    6,
+    8,
+    128
+   ],
+   "us": 1170.0
+  },
+  {
+   "index": 64,
+   "op": "CONV_2D",
+   "output_shape": [
+    1,
+    6,
+    8,
+    128
+   ],
+   "us": 2087.0
+  },
+  {
+   "index": 65,
+   "op": "AVERAGE_POOL_2D",
+   "output_shape": [
+    1,
+    1,
+    1,
+    128
+   ],
+   "us": 98.0
+  },
+  {
+   "index": 66,
+   "op": "CONV_2D",
+   "output_shape": [
+    1,
+    1,
+    1,
+    16
+   ],
+   "us": 124.0
+  },
+  {
+   "index": 67,
+   "op": "CONV_2D",
+   "output_shape": [
+    1,
+    1,
+    1,
+    128
+   ],
+   "us": 139.0
+  },
+  {
+   "index": 68,
+   "op": "LOGISTIC",
+   "output_shape": [
+    1,
+    1,
+    1,
+    128
+   ],
+   "us": 359.0
+  },
+  {
+   "index": 69,
+   "op": "MUL",
+   "output_shape": [
+    1,
+    6,
+    8,
+    128
+   ],
+   "us": 2203.0
+  },
+  {
+   "index": 70,
+   "op": "ADD",
+   "output_shape": [
+    1,
+    6,
+    8,
+    128
+   ],
+   "us": 968.0
+  },
+  {
+   "index": 71,
+   "op": "AVERAGE_POOL_2D",
+   "output_shape": [
+    1,
+    1,
+    1,
+    128
+   ],
+   "us": 63.0
+  },
+  {
+   "index": 72,
+   "op": "FULLY_CONNECTED",
+   "output_shape": [
+    1,
+    8
+   ],
+   "us": 102.0
+  },
+  {
+   "index": 73,
+   "op": "CONV_2D",
+   "output_shape": [
+    1,
+    6,
+    8,
+    32
+   ],
+   "us": 582.0
+  },
+  {
+   "index": 74,
+   "op": "RESHAPE",
+   "output_shape": [
+    1,
+    1536
+   ],
+   "us": 18.0
+  },
+  {
+   "index": 75,
+   "op": "FULLY_CONNECTED",
+   "output_shape": [
+    1,
+    8
+   ],
+   "us": 512.0
+  }
+ ]
+}

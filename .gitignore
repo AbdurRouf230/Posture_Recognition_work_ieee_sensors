@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv*/
+weights/
+esp32/build/
+esp32/results/**/partial.npz
+esp32/results/simulated/
+*.log
+logs/
+results/figures/

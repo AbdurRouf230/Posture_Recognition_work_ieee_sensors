@@ -1,0 +1,111 @@
+{
+ "model": "thermalnet_v2",
+ "seed": 9,
+ "set": "test",
+ "frames": 17736,
+ "frames_in_set": 17736,
+ "retries": 0,
+ "simulated": false,
+ "device_metrics": {
+  "accuracy": 0.9851149916648865,
+  "count_accuracy": 0.9971808791160583,
+  "posture_macro_f1": 0.979800335230696,
+  "det_f1": 0.9864751052761951,
+  "rmse": 1.1570687294006348,
+  "mean_iou": 0.806757926940918
+ },
+ "device_metrics_by_room": {
+  "A": {
+   "frames": 1762,
+   "accuracy": 0.9611237049102783,
+   "count_accuracy": 0.9875141978263855,
+   "posture_macro_f1": 0.9591641405830891,
+   "det_f1": 0.9725101397025687,
+   "rmse": 1.9249759912490845,
+   "mean_iou": 0.7830603718757629
+  },
+  "B": {
+   "frames": 15974,
+   "accuracy": 0.987761378288269,
+   "count_accuracy": 0.9982471466064453,
+   "posture_macro_f1": 0.9823507548502581,
+   "det_f1": 0.9881999332071691,
+   "rmse": 1.0381464958190918,
+   "mean_iou": 0.809677243232727
+  }
+ },
+ "pc_int8_metrics": {
+  "accuracy": 0.9851149916648865,
+  "count_accuracy": 0.9971808791160583,
+  "posture_macro_f1": 0.979800335230696,
+  "det_f1": 0.9864751052761951,
+  "rmse": 1.1570669412612915,
+  "mean_iou": 0.8067613840103149
+ },
+ "pc_fp32_metrics_full_set": {
+  "accuracy": 0.9842410683631897,
+  "count_accuracy": 0.9972372651100159,
+  "posture_macro_f1": 0.9782237219856884,
+  "det_f1": 0.986449327420913,
+  "rmse": 1.149537444114685,
+  "mean_iou": 0.8093522787094116
+ },
+ "agreement_with_pc_int8": {
+  "halves_same_decision": 1.0,
+  "frames_bit_exact": 17369,
+  "max_abs_diff_lsb_class": 1,
+  "max_abs_diff_lsb_box": 1,
+  "box_rmse_vs_pc_px": 0.0036001871339976788
+ },
+ "preprocess_us": {
+  "n": 17736,
+  "median": 702.0,
+  "p95": 739.0,
+  "mean": 703.6437753721245,
+  "min": 658.0,
+  "max": 804.0
+ },
+ "invoke_us": {
+  "n": 17736,
+  "median": 135444.0,
+  "p95": 135484.0,
+  "mean": 135445.97699594047,
+  "min": 135378.0,
+  "max": 135512.0
+ },
+ "on_board_us": {
+  "n": 17736,
+  "median": 136149.0,
+  "p95": 136205.0,
+  "mean": 136149.6207713126,
+  "min": 136049.0,
+  "max": 136280.0
+ },
+ "usb_round_trip_us": {
+  "n": 17736,
+  "median": 159935.0,
+  "p95": 160124.0,
+  "mean": 159823.40369869192,
+  "min": 158631.0,
+  "max": 165935.0
+ },
+ "latency_loop_us": {
+  "reps": 500,
+  "min": 135354,
+  "median": 135383,
+  "p90": 135398,
+  "max": 135479,
+  "mean": 135380
+ },
+ "model_bytes": 345944,
+ "sketch_bytes": 780704,
+ "arena_used_bytes": 165432,
+ "arena_in_psram": false,
+ "cpu_mhz": 240,
+ "host_wall_seconds": 2903.2,
+ "definitions": {
+  "agreement": "share of image halves where board and PC INT8 model give the same occupied/posture decision",
+  "on_board_us": "preprocessing + Invoke on the board (no USB transfer)",
+  "usb_round_trip_us": "laptop send -> board reply, includes the USB transfer"
+ }
+}

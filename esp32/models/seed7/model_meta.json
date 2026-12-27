@@ -1,0 +1,73 @@
+{
+ "model": "thermalnet_v2",
+ "seed": 7,
+ "train_mean": 0.12837283313274384,
+ "train_std": 0.8924026489257812,
+ "input_scale": 0.042186181992292404,
+ "input_zero_point": -26,
+ "class_output_index": 1,
+ "box_output_index": 0,
+ "class_scale": 0.06466634571552277,
+ "class_zero_point": 4,
+ "box_scale": 0.053624700754880905,
+ "box_zero_point": 23,
+ "tflite_bytes": 343888,
+ "ops": [
+  "ADD",
+  "AVERAGE_POOL_2D",
+  "CONCATENATION",
+  "CONV_2D",
+  "DEPTHWISE_CONV_2D",
+  "FULLY_CONNECTED",
+  "LOGISTIC",
+  "MUL",
+  "PAD",
+  "RESHAPE"
+ ],
+ "parameters": 228240,
+ "input_layout": "int8 NHWC (1,24,32,3); channel 0 = normalized frame, 1 = x, 2 = y",
+ "median_rule": "lower middle value of the 768 sorted pixels (torch.median)",
+ "tensorflow": "2.21.0",
+ "float_graph_max_abs_diff": {
+  "class_logits": 7.987022399902344e-06,
+  "box_logits": 5.245208740234375e-06
+ },
+ "pc_metrics": {
+  "test": {
+   "pytorch_fp32_cpu": {
+    "accuracy": 0.9862426519393921,
+    "count_accuracy": 0.9969553351402283,
+    "posture_macro_f1": 0.9828473940050565,
+    "det_f1": 0.9843471369130177,
+    "rmse": 1.1380788087844849,
+    "mean_iou": 0.8171893358230591
+   },
+   "tflite_int8_pc": {
+    "accuracy": 0.986129879951477,
+    "count_accuracy": 0.9968425631523132,
+    "posture_macro_f1": 0.982674956273768,
+    "det_f1": 0.9839037194789758,
+    "rmse": 1.1448960304260254,
+    "mean_iou": 0.8148553967475891
+   }
+  },
+  "inference": {
+   "pytorch_fp32_cpu": {
+    "accuracy": 0.9941775798797607,
+    "count_accuracy": 0.998908281326294,
+    "posture_macro_f1": 0.9960295712754177,
+    "det_f1": 0.9779823361114567,
+    "rmse": 1.3165111541748047,
+    "mean_iou": 0.8097430467605591
+   },
+   "tflite_int8_pc": {
+    "accuracy": 0.9939956068992615,
+    "count_accuracy": 0.998908281326294,
+    "posture_macro_f1": 0.9957615395043242,
+    "det_f1": 0.976987187461127,
+    "rmse": 1.322049856185913,
+    "mean_iou": 0.8077525496482849
+   }
+  }
+ }
+}
